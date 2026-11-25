@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="auth-section">
+    <div class="auth-container" style="max-width: 800px;">
+
+        <div class="auth-header">
+            <h1 class="auth-title">Privacy Policy</h1>
+            <p class="auth-subtitle">Last updated: November 25, 2026</p>
+        </div>
+
+        <div class="auth-card" style="padding: 2.5rem; text-align: left;">
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">1. Data We Collect</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">We collect only the data necessary to provide you with the Spendly service:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Account Information:</strong> Email address and password (securely hashed) when you create an account</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Expense Data:</strong> Transaction details you enter — amounts, categories, dates, descriptions, and notes</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Usage Data:</strong> Anonymous analytics about how you interact with the app (pages visited, features used) to improve the service</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7;">We do not collect sensitive personal information such as government IDs, bank account numbers, or credit card details.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">2. How We Use Your Data</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">Your data is used solely to provide and improve the Spendly service:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;">Authenticate you and secure your account</li>
+                    <li style="margin-bottom: 0.5rem;">Store, display, and organize your expense transactions</li>
+                    <li style="margin-bottom: 0.5rem;">Generate spending summaries, category breakdowns, and visual reports</li>
+                    <li style="margin-bottom: 0.5rem;">Send account-related communications (password resets, important updates)</li>
+                    <li style="margin-bottom: 0.5rem;">Analyze usage patterns to improve features and fix bugs</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7;">We do not use your financial data for advertising, profiling, or any commercial purpose beyond providing the service to you.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">3. Data Storage</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">Your expense data is stored in our secure database with the following protections:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;">Passwords are hashed using industry-standard bcrypt — we never store plaintext passwords</li>
+                    <li style="margin-bottom: 0.5rem;">Data is transmitted over HTTPS/TLS encryption</li>
+                    <li style="margin-bottom: 0.5rem;">Database access is restricted to authorized backend services only</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">You can export your data at any time from your account settings. Upon account deletion, all your personal data is permanently removed from our systems within 30 days.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">4. Third Party Services</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">We use a limited number of trusted third-party services to operate Spendly:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Hosting Provider:</strong> Cloud infrastructure for running the application (e.g., AWS, Google Cloud, or similar)</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Email Service:</strong> Transactional email delivery for account verification and password resets</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Analytics:</strong> Anonymous usage analytics (no personal or financial data included)</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">These providers process data only on our behalf and are bound by strict data processing agreements. We do not share your expense data with advertisers, data brokers, or any other third parties.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">5. Your Rights</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">You have the following rights regarding your data:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Access:</strong> View all data we hold about you in your account dashboard</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Export:</strong> Download your expense data in CSV/JSON format</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Rectification:</strong> Edit or update your expense entries at any time</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Deletion:</strong> Delete your account and all associated data permanently</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Portability:</strong> Take your data to another service</li>
+                </ul>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">6. Data Retention</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">We retain your data for as long as your account is active. After account deletion:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;">Expense data: deleted within 30 days</li>
+                    <li style="margin-bottom: 0.5rem;">Account credentials: deleted immediately</li>
+                    <li style="margin-bottom: 0.5rem;">Anonymized analytics: retained indefinitely but cannot be linked to you</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7;">We may retain certain information if legally required (e.g., for fraud prevention or compliance).</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">7. Cookies and Tracking</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">Spendly uses only essential cookies:</p>
+                <ul style="color: var(--ink-muted); line-height: 1.7; padding-left: 1.5rem; margin-bottom: 1rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Session cookie:</strong> Keeps you logged in securely</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>CSRF token:</strong> Protects against cross-site request forgery</li>
+                </ul>
+                <p style="color: var(--ink-muted); line-height: 1.7;">We do not use advertising cookies, tracking pixels, or third-party analytics cookies that identify you personally.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">8. Changes to This Policy</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7; margin-bottom: 1rem;">We may update this Privacy Policy from time to time. If we make material changes, we will notify you by email (to your registered address) and post the updated policy on this page with a revised "Last updated" date at least 30 days before the changes take effect.</p>
+                <p style="color: var(--ink-muted); line-height: 1.7;">Your continued use of Spendly after the effective date constitutes acceptance of the updated policy.</p>
+            </section>
+
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-family: var(--font-display); font-size: 1.3rem; color: var(--ink); margin-bottom: 0.75rem;">9. Contact Us</h2>
+                <p style="color: var(--ink-muted); line-height: 1.7;">If you have any questions about this Privacy Policy or your data, please contact us at <a href="mailto:privacy@spendly.example.com" style="color: var(--accent);">privacy@spendly.example.com</a>.</p>
+            </section>
+
+        </div>
+
+        <p class="auth-switch" style="margin-top: 1.5rem;">
+            <a href="{{ url_for('landing') }}">← Back to Spendly</a>
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}
